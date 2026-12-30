@@ -1,0 +1,20 @@
+{
+  "interface": {
+    "displayName": "Dubias Local"
+  },
+  "name": "dubias-local",
+  "plugins": [
+    {
+      "category": "Developer Tools",
+      "policy": {
+        "authentication": "ON_INSTALL",
+        "installation": "AVAILABLE"
+      },
+      "name": "dubias",
+      "source": {
+        "path": "./plugins/dubias",
+        "source": "local"
+      }
+    }
+  ]
+}

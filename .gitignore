@@ -1,0 +1,8 @@
+node_modules/
+state/profiles.json
+state/history.json
+state/.update.lock
+state/*.tmp
+state/*.tmp-*
+plugins/dubias/codex.mcp.json
+*.log

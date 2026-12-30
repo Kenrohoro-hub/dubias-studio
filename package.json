@@ -1,0 +1,34 @@
+{
+  "name": "dubias-studio",
+  "private": true,
+  "version": "1.1.0",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://github.com/Kenrohoro-hub/dubias-studio",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kenrohoro-hub/dubias-studio.git"
+  },
+  "description": "Local one-click web panel and Codex/MCP plugin built upon Ikaleio/dubias (lmfpd) with zero-API agent self-testing and auto-updating model banks",
+  "keywords": [
+    "dubias",
+    "lmfpd",
+    "codex",
+    "codex-plugin",
+    "mcp",
+    "llm-fingerprint"
+  ],
+  "scripts": {
+    "start": "node src/server.mjs",
+    "start:open": "node src/server.mjs --open",
+    "mcp": "node src/mcp-server.mjs",
+    "install:codex": "node scripts/install-codex.mjs",
+    "uninstall:codex": "node scripts/install-codex.mjs --uninstall",
+    "update-kernel": "npm install lmfpd@latest --no-audit --no-fund"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.0",
+    "lmfpd": "latest",
+    "zod": "^3.25.0"
+  }
+}

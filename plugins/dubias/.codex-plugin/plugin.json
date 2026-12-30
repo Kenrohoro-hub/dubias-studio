@@ -1,0 +1,30 @@
+{
+  "name": "dubias",
+  "version": "1.1.0",
+  "description": "Local Dubias LLM model fingerprint detection, zero-API agent self-testing, tokenizer probing, and shared channel profiles for Codex.",
+  "author": {
+    "name": "Kenrohoro-hub",
+    "url": "https://github.com/Kenrohoro-hub"
+  },
+  "homepage": "https://github.com/Kenrohoro-hub/dubias-studio",
+  "repository": "https://github.com/Kenrohoro-hub/dubias-studio",
+  "license": "MIT",
+  "skills": "./skills/",
+  "mcpServers": "./codex.mcp.json",
+  "interface": {
+    "displayName": "Dubias Fingerprint",
+    "shortDescription": "Detect LLM model fingerprints via local Dubias",
+    "longDescription": "Run local Dubias (lmfpd) fingerprint detection, zero-API agent self-testing, optional tokenizer probing, model listing, history lookup, and reference-bank updates using locally stored API channel profiles shared with the one-click web panel.",
+    "developerName": "Kenrohoro-hub",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive"
+    ],
+    "defaultPrompt": [
+      "用 dubias 无 API 自测你当前模型的指纹。",
+      "用 dubias 列出已保存的 API 渠道。",
+      "检测某个已保存渠道的默认模型指纹并做分词器探测。",
+      "检查并更新本机 dubias 指纹参考库。"
+    ]
+  }
+}
